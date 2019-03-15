@@ -1,0 +1,42 @@
+*Term Frequency-*
+
+Tf-idf stands for term frequency-inverse document frequency, and the tf-idf weight is a weight often used in information retrieval and text mining. A statistical measure used to evaluate how important a word is to a document in a collection or corpus. The importance increases proportionally to the number of times a word appears in the document but is offset by the frequency of the word in the corpus. Variations of the tf-idf weighting scheme are often used by search engines as a central tool in scoring and ranking a document's relevance given a user query.
+
+*Inverse document frequency-*
+Raw term frequency as above suffers from a critical problem: all terms are considered equally important when it comes to assessing relevancy on a query. In fact certain terms have little or no discriminating power in determining relevance. For instance, a collection of documents on the auto industry is likely to have the term auto in almost every document. To this end, we introduce a mechanism for attenuating the effect of terms that occur too often in the collection to be meaningful for relevance determination. An immediate idea is to scale down the term weights of terms with high collection frequency, defined to be the total number of occurrences of a term in the collection. The idea would be to reduce the $\mbox{tf}$ weight of a term by a factor that grows with its collection frequency.
+
+Instead, it is more commonplace to use for this purpose the document frequency $\mbox{df}_t$, defined to be the number of documents in the collection that contain a term $t$. This is because in trying to discriminate between documents for the purpose of scoring it is better to use a document-level statistic (such as the number of documents containing a term) than to use a collection-wide statistic for the term. 
+
+*K-Means Clustering-*
+K is the number that represents how many things that come under a category also called as Cluster.
+Similarity between things is measured using euclidean Distance.
+
+K-means Clustering has been executed using the one keyword data
+!https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP7/input_bench_data.JPG(Input Data is taken as Question +Answer+image name)!
+
+*Examples of Cluster 1-*
+what cross the river 
+what park against the bench near the water
+what is facing the water on a rainy day
+what sit outside the shop display plush toy
+what sit next to the log bench and post message
+
+All with counts as answer are clustered together.
+
+Following is graph representation of clusters along with count:
+!https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP7/KM_Graph.JPG!
+
+Create a KMeans and EM Model with context-based text dataset
+
+    1.There is little possibility for the combination therapy with ERI and GEM at the specific doses to be regarded as a new treatment option for Japanese patients.
+    2.Emerging evidence suggests that the biological functions of circRNAs including serving as ceRNAs or miRNA sponges
+    3.Breast cancer is the most frequently occurring cancer and the leading cause of cancer-related death among women worldwide.
+
+EM model for clustering:
+
+Alternate steps until model parameters don’t change much:
+
+E step: Estimate distribution over labels given a certain fixed model.
+
+M step: Choose new parameters for model to maximize expected log-likelihood of observed data and hidden variables.
+!https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP7/EM_ouput.JPG!
