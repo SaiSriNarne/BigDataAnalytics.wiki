@@ -40,3 +40,5 @@ E step: Estimate distribution over labels given a certain fixed model.
 
 M step: Choose new parameters for model to maximize expected log-likelihood of observed data and hidden variables.
 !https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP7/EM_ouput.JPG!
+
+Code- "Source Code ICP7":https://github.com/SaiSriNarne/BigDataAnalytics/tree/master/ICP7
