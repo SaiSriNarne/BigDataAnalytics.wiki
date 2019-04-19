@@ -51,5 +51,5 @@ Final Confusion Matrix-
 0.0  1.0  1.0  3.0  
 ![](https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP10/final_output.PNG)
 
-[Link to code-](https://github.com/SaiSriNarne/BigDataAnalytics/tree/master/ICP10)
+[Link to code](https://github.com/SaiSriNarne/BigDataAnalytics/tree/master/ICP10)
 
