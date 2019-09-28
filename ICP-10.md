@@ -23,7 +23,8 @@ Model Used in Code- Random Forest
 ![](https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP10/RandomForest.JPG)
 Key descriptors are generated for all the images in train and test.
 ![](https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP10/keyDescriptors.JPG)
-Confusion Matrix-
+
+Confusion Matrix- It represents a table often classifying the data items knowing the true and predicted values.
 Factors Affecting the Confusion Matrix:
 * Domain based  Feature Selection
 * RGB 
