@@ -25,17 +25,17 @@ Key descriptors are generated for all the images in train and test.
 ![](https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP10/keyDescriptors.JPG)
 Confusion Matrix-
 Factors Affecting the Confusion Matrix:
-        •Domain based  Feature Selection
-          •RGB 
-          •Color Histogram
-          •SIFT / SURF
-          •Edge Detection
-        •Ambiguity between  Categories
-        •Different  Sources of Data for Training and Testing
-        •Social Media Data has a lot of diverse  as well noisy data 
-        •Size of Data
-        •Choice of Classification Algorithm
-        •Preprocessing  data in terms of size, noise data reduction  etc.
+* Domain based  Feature Selection
+* RGB 
+* Color Histogram
+* SIFT / SURF
+* Edge Detection
+* Ambiguity between  Categories
+* Different  Sources of Data for Training and Testing
+* Social Media Data has a lot of diverse  as well noisy data 
+* Size of Data
+* Choice of Classification Algorithm
+* Preprocessing  data in terms of size, noise data reduction  etc.
 **Confusion Matrix for an image is-**
 ![](https://github.com/SaiSriNarne/BigDataAnalytics/blob/master/ICP10/ConfusionMatrix.JPG)
 Histogram of an image-
